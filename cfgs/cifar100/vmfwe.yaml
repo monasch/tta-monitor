@@ -1,0 +1,44 @@
+MODEL:
+  ADAPTATION: vmfwe
+  ARCH: Hendrycks2020AugMix_ResNeXt
+TEST:
+  BATCH_SIZE: 100
+  RESET: 'new_corruption'
+CORRUPTION:
+  DATASET: cifar100
+  SEVERITY:
+    - 1
+  #  - 2
+  #  - 3
+  #  - 4
+  #  - 5
+  TYPE:
+    - gaussian_noise
+  #  - shot_noise
+  #  - impulse_noise
+  #  - defocus_blur
+  #  - glass_blur
+  #  - motion_blur
+  #  - zoom_blur
+  #  - snow
+  #  - frost
+  #  - fog
+  #  - brightness
+  #  - contrast
+  #  - elastic_transform
+  #  - pixelate
+  #  - jpeg_compression
+OPTIM:
+  STEPS: 1
+LGFE:
+  S: 3
+  K_KAPPA_TRANS: False
+  K_KAPPA_OBS: False 
+  MEAN_INIT_MODE: source_weights 
+  LEARN_MU_0: False 
+  LEARN_0_NOISE: False 
+  LEARN_OBS_NOISE: False 
+  LEARN_TRANS_NOISE: False 
+  TRANS_NOISE_INIT: 1000 
+  OBS_NOISE_INIT: 100 
+DATA_DIR: '../../../../nvmestore/mschirm/'

@@ -1,0 +1,14 @@
+MODEL:
+  ADAPTATION: lame
+  ARCH: ImageNetV2Standard_R50
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: imagenetv2
+  SEVERITY:
+    - 5
+  TYPE:
+    - V2
+LAME:
+  KNN: 1
+DATA_DIR: '../../../../nvmestore/mschirm/'

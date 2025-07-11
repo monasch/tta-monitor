@@ -1,0 +1,18 @@
+MODEL:
+  ADAPTATION: lame
+  ARCH: FMoWNetwork
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: fmow
+  SEVERITY:
+    - 5
+  TYPE:
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+LAME:
+  KNN: 5
+DATA_DIR: '../../../../nvmestore/mschirm/'

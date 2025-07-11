@@ -1,0 +1,32 @@
+MODEL:
+  ADAPTATION: lgfe
+  ARCH: Standard
+TEST:
+  BATCH_SIZE: 100
+CORRUPTION:
+  DATASET: cifar10
+  SEVERITY:
+    - 5
+  TYPE:
+    - gaussian_noise
+    - shot_noise
+    - impulse_noise
+    - defocus_blur
+    - glass_blur
+    - motion_blur
+    - zoom_blur
+    - snow
+    - frost
+    - fog
+    - brightness
+    - contrast
+    - elastic_transform
+    - pixelate
+    - jpeg_compression
+OPTIM:
+  STEPS: 1
+LGFE:
+  COVSTRUCTURE: 'full'
+  JITTER: 1e-3
+  REG_JITTER: 1e-5
+DATA_DIR: ../../data/

@@ -1,0 +1,38 @@
+MODEL:
+  ADAPTATION: sar
+  ARCH: ImageNetVitbase_timm
+TEST:
+  BATCH_SIZE: 64
+  RESET: new_corruption
+  SHUFFLE: True
+CORRUPTION:
+  DATASET: imagenetc
+  SEVERITY:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+  TYPE:
+    - gaussian_noise
+    - shot_noise
+    - impulse_noise
+    - defocus_blur
+    - glass_blur
+    - motion_blur
+    - zoom_blur
+    - snow
+    - frost
+    - fog
+    - brightness
+    - contrast
+    - elastic_transform
+    - pixelate
+    - jpeg_compression
+SAR:
+  MARGIN_E0: 0.92103403719
+OPTIM: 
+  LR: 0.01
+  METHOD: SGD
+DATA_DIR: '../../../../nvmestore/mschirm/'
+

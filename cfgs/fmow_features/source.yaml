@@ -1,0 +1,15 @@
+MODEL:
+  ADAPTATION: source
+  ARCH: FMoWClipLinLayer
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: fmow_features
+  SEVERITY:
+    - 5
+  TYPE:
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15

@@ -1,0 +1,27 @@
+MODEL:
+  ADAPTATION: vmfwe
+  ARCH: CIFAR101Standard
+TEST:
+  BATCH_SIZE: 100
+  RESET: new_corruption
+  SHUFFLE: True
+CORRUPTION:
+  DATASET: cifar101
+  SEVERITY:
+    - 5
+  TYPE:
+    - '10.1'
+OPTIM:
+  STEPS: 1
+LGFE:
+  S: 3
+  K_KAPPA_TRANS: False
+  K_KAPPA_OBS: False 
+  MEAN_INIT_MODE: source_weights 
+  LEARN_MU_0: False 
+  LEARN_0_NOISE: False 
+  LEARN_OBS_NOISE: False 
+  LEARN_TRANS_NOISE: False 
+  TRANS_NOISE_INIT: 1000 
+  OBS_NOISE_INIT: 100 
+DATA_DIR: '../../../../nvmestore/mschirm/'

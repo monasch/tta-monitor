@@ -1,0 +1,39 @@
+MODEL:
+  ADAPTATION: shot
+  ARCH: Hendrycks2020AugMix_ResNeXt
+TEST:
+  BATCH_SIZE: 100
+  RESET: new_corruption
+  SHUFFLE: True
+CORRUPTION:
+  DATASET: cifar100
+  SEVERITY:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+  TYPE:
+    - gaussian_noise
+    - shot_noise
+    - impulse_noise
+    - defocus_blur
+    - glass_blur
+    - motion_blur
+    - zoom_blur
+    - snow
+    - frost
+    - fog
+    - brightness
+    - contrast
+    - elastic_transform
+    - pixelate
+    - jpeg_compression
+OPTIM:
+  METHOD: 'SGD'
+  LR: 0.001
+SHOT:
+  BETA: 0.3
+DATA_DIR: '../../../../nvmestore/mschirm/'
+  
+

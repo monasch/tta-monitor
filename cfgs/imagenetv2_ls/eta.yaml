@@ -1,0 +1,27 @@
+MODEL:
+  ADAPTATION: eta
+  ARCH: ImageNetV2Standard_R50
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: imagenetv2
+  SEVERITY:
+    - 5
+  TYPE:
+    - V2
+OPTIM:
+  METHOD: Adam
+  STEPS: 1
+  BETA: 0.9
+  LR: 1e-3 
+  WD: 0.
+  MT: 0.999
+  RST: 0.01
+  AP: 0.92
+EATA:
+  FISHER_ALPHA: 0
+  E_MARGIN: 0.4 # 0.4 * log(K)
+  D_MARGIN: 0.4
+DATA_DIR: '../../../../nvmestore/mschirm/'
+
+# orig paper: momentum of 0.9, batch size of 64, and learning rate of 0.005

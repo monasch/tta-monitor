@@ -1,0 +1,15 @@
+MODEL:
+  ADAPTATION: norm
+  ARCH: FMoWNetwork
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: fmow
+  SEVERITY:
+    - 5
+  TYPE:
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15

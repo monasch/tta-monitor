@@ -1,0 +1,38 @@
+MODEL:
+  ADAPTATION: tent
+  ARCH: ImageNetVitbase_timm
+TEST:
+  BATCH_SIZE: 64
+  RESET: never
+  SHUFFLE: True
+CORRUPTION:
+  DATASET: imagenetc
+  SEVERITY:
+#    - 1
+#    - 2
+#    - 3
+#    - 4
+    - 5
+  TYPE:
+    - brightness
+    - snow
+    - fog
+    - frost
+    - shot_noise
+    - impulse_noise
+    - defocus_blur
+    - glass_blur
+    - motion_blur
+    - zoom_blur
+    - contrast
+    - elastic_transform
+    - jpeg_compression
+    - pixelate
+    - gaussian_noise
+OPTIM:
+  METHOD: SGD
+  STEPS: 1
+  BETA: 0.9
+  LR: 0.001
+  WD: 0.
+DATA_DIR: '../../../../nvmestore/mschirm/'

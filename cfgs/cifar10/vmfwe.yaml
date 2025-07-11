@@ -1,0 +1,36 @@
+MODEL:
+  ADAPTATION: vmfwe
+  ARCH: Standard
+TEST:
+  BATCH_SIZE: 64
+  RESET: 'new_corruption'
+  SHUFFLE: True
+CORRUPTION:
+  DATASET: cifar10
+  SEVERITY:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+  TYPE:
+    - gaussian_noise
+  #  - shot_noise
+  #  - impulse_noise
+  #  - defocus_blur
+  #  - glass_blur
+  #  - motion_blur
+  #  - zoom_blur
+  #  - snow
+  #  - frost
+  #  - fog
+  #  - brightness
+  #  - contrast
+  #  - elastic_transform
+  #  - pixelate
+  #  - jpeg_compression
+OPTIM:
+  STEPS: 1
+LGFE:
+  S: 3
+DATA_DIR: '../../../../nvmestore/mschirm/'

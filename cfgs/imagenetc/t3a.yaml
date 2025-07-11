@@ -1,0 +1,34 @@
+MODEL:
+  ADAPTATION: t3a
+  ARCH: ImageNetVitbase_timm
+TEST:
+  BATCH_SIZE: 64
+  RESET: new_corruption
+  SHUFFLE: True
+CORRUPTION:
+  DATASET: imagenetc
+  SEVERITY:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+  TYPE:
+    - gaussian_noise
+    - shot_noise
+    - impulse_noise
+    - defocus_blur
+    - glass_blur
+    - motion_blur
+    - zoom_blur
+    - snow
+    - frost
+    - fog
+    - brightness
+    - contrast
+    - elastic_transform
+    - pixelate
+    - jpeg_compression
+T3A:
+  FILTER_K: None
+DATA_DIR: '/nvmestore/mschirm/'

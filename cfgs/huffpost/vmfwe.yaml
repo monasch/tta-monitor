@@ -1,0 +1,27 @@
+MODEL:
+  ADAPTATION: vmfwe
+  ARCH: ArticleNetwork
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: huffpost
+  SEVERITY:
+    - 5
+  TYPE:
+    - 2016
+    - 2017
+    - 2018
+DATA_DIR: '../../../../nvmestore/mschirm/'
+OPTIM:
+  STEPS: 1
+LGFE:
+  S: 3
+  K_KAPPA_TRANS: False
+  K_KAPPA_OBS: False 
+  MEAN_INIT_MODE: source_weights 
+  LEARN_MU_0: False 
+  LEARN_0_NOISE: False 
+  LEARN_OBS_NOISE: False 
+  LEARN_TRANS_NOISE: False 
+  TRANS_NOISE_INIT: 1000 
+  OBS_NOISE_INIT: 100 

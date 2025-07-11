@@ -1,0 +1,41 @@
+MODEL:
+  ADAPTATION: lgfe
+  ARCH: Standard
+TEST:
+  BATCH_SIZE: 100
+  RESET: 'new_corruption'
+  SHUFFLE: True
+CORRUPTION:
+  DATASET: cifar10
+  SEVERITY:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+  TYPE:
+    - gaussian_noise
+    - shot_noise
+    - impulse_noise
+    - defocus_blur
+    - glass_blur
+    - motion_blur
+    - zoom_blur
+    - snow
+    - frost
+    - fog
+    - brightness
+    - contrast
+    - elastic_transform
+    - pixelate
+    - jpeg_compression
+OPTIM:
+  STEPS: 1
+LGFE:
+  S: 3
+  COVSTRUCTURE: 'full'
+  JITTER: 1e-3
+  REG_JITTER: 1e-3
+  REGULARIZATION: 'jitter'
+  NORMALIZE: False
+DATA_DIR: '../../../../nvmestore/mschirm/'

@@ -1,0 +1,23 @@
+MODEL:
+  ADAPTATION: lgfe
+  ARCH: FMoWClipLinLayer
+TEST:
+  BATCH_SIZE: 16
+CORRUPTION:
+  DATASET: fmow_features
+  SEVERITY:
+    - 5
+  TYPE:
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+OPTIM:
+  STEPS: 1
+LGFE:
+  S: 3
+  COVSTRUCTURE: 'full'
+  INV_PRIOR: False
+  JITTER: 1e-3
+  REG_JITTER: 1e-3

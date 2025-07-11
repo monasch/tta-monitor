@@ -1,0 +1,58 @@
+MODEL:
+  ADAPTATION: vmfwe
+  ARCH: ImageNetVitbase_timm
+TEST:
+  BATCH_SIZE: 64
+  RESET: new_corruption
+  SHUFFLE: True
+CORRUPTION:
+  DATASET: imagenetc
+  SEVERITY:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+  TYPE:
+    - gaussian_noise
+  #  - shot_noise
+  #  - impulse_noise
+  #  - defocus_blur
+  #  - glass_blur
+  #  - motion_blur
+  #  - zoom_blur
+  #  - snow
+  #  - frost
+  #  - fog
+  #  - brightness
+  #  - contrast
+  #  - elastic_transform
+  #  - pixelate
+  #  - jpeg_compression
+OPTIM:
+  STEPS: 1
+LGFE:
+  BATCH_NORM: False
+  COMPUTE_LOG_PARTITION: True
+  COVSTRUCTURE: full
+  INV_PRIOR: False
+  JITTER: 1e-05
+  K_KAPPA_OBS: False
+  K_KAPPA_TRANS: False
+  LEARN_0_NOISE: False
+  LEARN_MU_0: False
+  LEARN_OBS_NOISE: False
+  LEARN_PI: True
+  LEARN_TRANS_NOISE: False
+  MEAN_INIT_MODE: source_weights
+  NORMALIZE: True
+  OBS_NOISE_INIT: 100
+  PREDICTION_MODE: post_mean
+  REGULARIZATION: jitter
+  REG_JITTER: 1e-05
+  RESET_OBS_NOISE: False
+  RESET_TRANS_NOISE: False
+  S: 3
+  SAMPLE: False
+  TRANS_NOISE_INIT: 100
+DATA_DIR: '/nvmestore/mschirm/'

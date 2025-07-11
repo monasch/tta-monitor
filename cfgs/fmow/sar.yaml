@@ -1,0 +1,21 @@
+MODEL:
+  ADAPTATION: sar
+  ARCH: FMoWNetwork
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: fmow
+  SEVERITY:
+    - 5
+  TYPE:
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+SAR:
+  MARGIN_E0: 1.65085375402
+OPTIM:
+  LR: 0.00025
+  METHOD: SGD
+DATA_DIR: '../../../../nvmestore/mschirm/'

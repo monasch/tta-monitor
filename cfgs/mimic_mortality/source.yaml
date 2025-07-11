@@ -1,0 +1,13 @@
+MODEL:
+  ADAPTATION: source
+  ARCH: MIMICTransformer
+TEST:
+  BATCH_SIZE: 128
+CORRUPTION:
+  DATASET: mimic_mortality
+  SEVERITY:
+    - 5
+  TYPE:
+    - 2014
+    - 2017
+DATA_DIR: ../../data/mimic

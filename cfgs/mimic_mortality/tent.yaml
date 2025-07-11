@@ -1,0 +1,22 @@
+MODEL:
+  ADAPTATION: tent
+  ARCH: FMoWNetwork
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: fmow
+  SEVERITY:
+    - 5
+  TYPE:
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+OPTIM:
+  METHOD: Adam
+  STEPS: 1
+  BETA: 0.9
+  LR: 1e-4
+  WD: 0.
+DATA_DIR: ../../data/mimic

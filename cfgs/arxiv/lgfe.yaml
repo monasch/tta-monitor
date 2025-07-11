@@ -1,0 +1,22 @@
+MODEL:
+  ADAPTATION: lgfe
+  ARCH: ArticleNetwork
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: arxiv
+  SEVERITY:
+    - 5
+  TYPE:
+    - 2017
+    - 2018
+    - 2019
+    - 2020
+    - 2021
+    - 2022
+OPTIM:
+  STEPS: 1
+LGFE:
+  S: 3
+  COVSTRUCTURE: 'diagonal'
+DATA_DIR: '../../../../nvmestore/mschirm/'

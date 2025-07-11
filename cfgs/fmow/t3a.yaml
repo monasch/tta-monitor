@@ -1,0 +1,18 @@
+MODEL:
+  ADAPTATION: t3a
+  ARCH: FMoWNetwork
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: fmow
+  SEVERITY:
+    - 5
+  TYPE:
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+T3A:
+  FILTER_K: None
+DATA_DIR: '../../../../nvmestore/mschirm/'

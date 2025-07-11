@@ -1,0 +1,25 @@
+MODEL:
+  ADAPTATION: vmfwe
+  ARCH: ImageNetV2Standard_R50
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: imagenetv2
+  SEVERITY:
+    - 5
+  TYPE:
+    - V2
+OPTIM:
+  STEPS: 1
+LGFE:
+  S: 3
+  K_KAPPA_TRANS: False
+  K_KAPPA_OBS: False 
+  MEAN_INIT_MODE: source_weights 
+  LEARN_MU_0: False 
+  LEARN_0_NOISE: False 
+  LEARN_OBS_NOISE: False 
+  LEARN_TRANS_NOISE: False 
+  TRANS_NOISE_INIT: 1000 
+  OBS_NOISE_INIT: 100 
+DATA_DIR: '../../../../nvmestore/mschirm/'

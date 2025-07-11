@@ -1,0 +1,27 @@
+MODEL:
+  ADAPTATION: norm
+  ARCH: ArticleNetwork
+TEST:
+  BATCH_SIZE: 32
+CORRUPTION:
+  DATASET: huffpost
+  SEVERITY:
+    - 5
+  TYPE:
+    - 2016
+    - 2017
+    - 2018
+DATA_DIR: '../../../../nvmestore/mschirm/'
+OPTIM:
+  METHOD: Adam
+  STEPS: 1
+  BETA: 0.9
+  LR: 2e-05
+  MOMENTUM: 0.9
+  WD: 0.01
+  MT: 0.9999
+  RST: 0.01
+  AP: 0.9  
+
+# has optimizer as it is trained on 
+# cotta setting from cifar10c

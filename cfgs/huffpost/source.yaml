@@ -1,0 +1,14 @@
+MODEL:
+  ADAPTATION: source
+  ARCH: ArticleNetwork
+TEST:
+  BATCH_SIZE: 32
+CORRUPTION:
+  DATASET: huffpost
+  SEVERITY:
+    - 5
+  TYPE:
+    - 2016
+    - 2017
+    - 2018
+DATA_DIR: '../../../../nvmestore/mschirm/'

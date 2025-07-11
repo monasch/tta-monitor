@@ -1,0 +1,21 @@
+MODEL:
+  ADAPTATION: lgfe
+  ARCH: FMoWNetwork
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: fmow
+  SEVERITY:
+    - 5
+  TYPE:
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+OPTIM:
+  STEPS: 1
+LGFE:
+  S: 5
+  COVSTRUCTURE: 'diagonal'
+DATA_DIR: ../../data/mimic

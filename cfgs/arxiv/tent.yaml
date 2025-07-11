@@ -1,0 +1,24 @@
+MODEL:
+  ADAPTATION: tent
+  ARCH: ArticleNetwork
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: arxiv
+  SEVERITY:
+    - 5
+  TYPE:
+    - 2017
+    - 2018
+    - 2019
+    - 2020
+    - 2021
+    - 2022
+DATA_DIR: '../../../../nvmestore/mschirm/'
+OPTIM:
+  METHOD: Adam
+  STEPS: 1
+  BETA: 0.9
+  LR: 1e-5
+  WD: 0.
+DATA_DIR: '../../../../nvmestore/mschirm/'

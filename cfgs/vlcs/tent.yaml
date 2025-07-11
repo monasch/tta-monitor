@@ -1,0 +1,21 @@
+MODEL:
+  ADAPTATION: tent
+  ARCH: VLCSResNet50
+TEST:
+  BATCH_SIZE: 32
+CORRUPTION:
+  DATASET: vlcs
+  SEVERITY:
+    - 5
+  TYPE:
+    - 0
+    - 1
+    - 2
+    - 3 
+OPTIM:
+  METHOD: Adam
+  STEPS: 1
+  BETA: 0.9
+  LR: 1e-5
+  WD: 0.
+DATA_DIR: '../../../../nvmestore/mschirm/'

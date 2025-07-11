@@ -1,0 +1,20 @@
+MODEL:
+  ADAPTATION: sar
+  ARCH: CIFAR101Standard
+TEST:
+  BATCH_SIZE: 100
+  RESET: new_corruption
+  SHUFFLE: True
+CORRUPTION:
+  DATASET: cifar101
+  SEVERITY:
+    - 5
+  TYPE:
+    - '10.1'
+SAR:
+  MARGIN_E0: 0.92103403719
+OPTIM: 
+  LR: 0.01
+  METHOD: SGD
+DATA_DIR: '../../../../nvmestore/mschirm/'
+

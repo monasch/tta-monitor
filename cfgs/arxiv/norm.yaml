@@ -1,0 +1,17 @@
+MODEL:
+  ADAPTATION: norm
+  ARCH: ArticleNetwork
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: arxiv
+  SEVERITY:
+    - 5
+  TYPE:
+    - 2017
+    - 2018
+    - 2019
+    - 2020
+    - 2021
+    - 2022
+DATA_DIR: '../../../../nvmestore/mschirm/'

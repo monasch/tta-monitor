@@ -1,0 +1,17 @@
+MODEL:
+  ADAPTATION: t3a
+  ARCH: PACSResNet50
+TEST:
+  BATCH_SIZE: 32
+CORRUPTION:
+  DATASET: pacs
+  SEVERITY:
+    - 5
+  TYPE:
+    - 0
+    - 1
+  #  - 2
+    - 3 
+T3A:
+  FILTER_K: None
+DATA_DIR: '../../../../nvmestore/mschirm/'

@@ -1,0 +1,25 @@
+MODEL:
+  ADAPTATION: sar
+  ARCH: EVISResNet
+TEST:
+  BATCH_SIZE: 2000
+CORRUPTION:
+  DATASET: evis
+  SEVERITY:
+    - 5
+  TYPE:
+    - 2012
+    - 2013
+    - 2014
+    - 2015
+    - 2016
+    - 2017
+    - 2018
+    - 2019
+    - 2020
+DATA_DIR: '../../../../nvmestore/mschirm/EVIS_40'
+SAR:
+  MARGIN_E0: 0.92103403719 # 10 classes
+OPTIM:
+  LR: 0.001
+  METHOD: SGD

@@ -1,0 +1,29 @@
+MODEL:
+  ADAPTATION: eta
+  ARCH: CIFAR101Standard
+TEST:
+  BATCH_SIZE: 100
+  RESET: new_corruption
+  SHUFFLE: True
+CORRUPTION:
+  DATASET: cifar101
+  SEVERITY:
+    - 5
+  TYPE:
+    - '10.1'
+OPTIM:
+  METHOD: Adam
+  STEPS: 1
+  BETA: 0.9
+  LR: 1e-3 
+  WD: 0.
+  MT: 0.999
+  RST: 0.01
+  AP: 0.92
+EATA:
+  FISHER_ALPHA: 0
+  E_MARGIN: 0.92103403719
+  D_MARGIN: 0.4
+DATA_DIR: '../../../../nvmestore/mschirm/'
+
+# orig paper: momentum of 0.9, batch size of 64, and learning rate of 0.005

@@ -1,0 +1,29 @@
+MODEL:
+  ADAPTATION: cotta
+  ARCH: FMoWNetwork
+TEST:
+  BATCH_SIZE: 64
+CORRUPTION:
+  DATASET: fmow
+  SEVERITY:
+    - 5
+  TYPE:
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+OPTIM:
+  METHOD: Adam
+  STEPS: 1
+  BETA: 0.9
+  LR: 1e-4
+  MOMENTUM: 0.9
+  WD: 0.
+  MT: 0.999
+  RST: 0.01
+  AP: 0.08
+DATA_DIR: ../../data/mimic
+
+# has optimizer as it is trained on 
+# cotta setting from cifar10c

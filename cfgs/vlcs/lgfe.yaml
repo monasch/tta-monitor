@@ -1,0 +1,20 @@
+MODEL:
+  ADAPTATION: lgfe
+  ARCH: VLCSResNet50
+TEST:
+  BATCH_SIZE: 32
+CORRUPTION:
+  DATASET: vlcs
+  SEVERITY:
+    - 5
+  TYPE:
+    - 0
+    - 1
+    - 2
+    - 3 
+OPTIM:
+  STEPS: 1
+LGFE:
+  S: 3
+  COVSTRUCTURE: 'diagonal'
+DATA_DIR: '../../../../nvmestore/mschirm/'

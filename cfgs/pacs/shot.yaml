@@ -1,0 +1,20 @@
+MODEL:
+  ADAPTATION: shot
+  ARCH: PACSResNet50
+TEST:
+  BATCH_SIZE: 32
+CORRUPTION:
+  DATASET: pacs
+  SEVERITY:
+    - 5
+  TYPE:
+    - 0
+    - 1
+   # - 2
+    - 3 
+DATA_DIR: '../../../../nvmestore/mschirm/'
+SHOT:
+  BETA: 0.1
+OPTIM:
+  METHOD: 'SGD'
+  LR: 0.0001
